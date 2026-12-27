@@ -23,7 +23,7 @@ The site is portable static output. Node 22+ generates `dist/`; a production hos
 5. Redirect `/species/cacatuoides` to `/species/cacatuoides/` with 301/308. Serve the final canonical root `https://apistopalace.com/`; redirect HTTP and any enabled www alias to that single origin.
 6. Confirm the provider URL works before proposing exact DNS records. DNS values depend on the selected provider and must be obtained from it; none are invented here. Preserve all unrelated MX, TXT and other records.
 7. Get explicit confirmation for the concrete DNS change. Then verify domain ownership, TLS and redirects before treating the custom domain as live.
-8. Verify robots allows crawling, canonical URLs use the final domain, the sitemap returns XML, and utilities such as Finder remain noindex. Submit the sitemap only after the launch is authorized and verified.
+8. Verify robots allows crawling, canonical URLs use the final domain, the sitemap returns XML, and the public Finder is indexable while credits and error pages remain noindex. Submit the sitemap only after the launch is authorized and verified.
 
 ## Smoke checks
 
